@@ -1,0 +1,175 @@
+{
+  "checks": [
+    {
+      "name": "partition_p0",
+      "ok": true,
+      "detail": "|E|=48, |V|=48, |T|=160"
+    },
+    {
+      "name": "partition_p1",
+      "ok": true,
+      "detail": "|E|=48, |V|=48, |T|=160"
+    },
+    {
+      "name": "partition_p2",
+      "ok": true,
+      "detail": "|E|=48, |V|=48, |T|=160"
+    },
+    {
+      "name": "partition_p3",
+      "ok": true,
+      "detail": "|E|=48, |V|=48, |T|=160"
+    },
+    {
+      "name": "partition_p4",
+      "ok": true,
+      "detail": "|E|=48, |V|=48, |T|=160"
+    },
+    {
+      "name": "hikari_HIK0_zero_leak",
+      "ok": true,
+      "detail": "n=30002, cross_overlap=0, inter_fold_overlap=0"
+    },
+    {
+      "name": "hikari_HIK1_zero_leak",
+      "ok": true,
+      "detail": "n=30001, cross_overlap=0, inter_fold_overlap=0"
+    },
+    {
+      "name": "hikari_HIK2_zero_leak",
+      "ok": true,
+      "detail": "n=29999, cross_overlap=0, inter_fold_overlap=0"
+    },
+    {
+      "name": "hikari_HIK3_zero_leak",
+      "ok": true,
+      "detail": "n=29998, cross_overlap=0, inter_fold_overlap=0"
+    },
+    {
+      "name": "hikari_zero_label_conflicts",
+      "ok": true,
+      "detail": "unique_vectors=120000, conflicts=0"
+    },
+    {
+      "name": "file_e1_period_table.csv",
+      "ok": true,
+      "detail": "bytes=382700"
+    },
+    {
+      "name": "file_e1_stats_ci.csv",
+      "ok": true,
+      "detail": "bytes=7231"
+    },
+    {
+      "name": "file_e1_coverage_spread.csv",
+      "ok": true,
+      "detail": "bytes=874"
+    },
+    {
+      "name": "file_e2_mtc_regressors.csv.gz",
+      "ok": true,
+      "detail": "bytes=316264"
+    },
+    {
+      "name": "file_e3_bsel_ablation.csv.gz",
+      "ok": true,
+      "detail": "bytes=168856"
+    },
+    {
+      "name": "file_e3_bsel_sensitivity.csv",
+      "ok": true,
+      "detail": "bytes=156617"
+    },
+    {
+      "name": "file_e3_sample_efficiency.csv.gz",
+      "ok": true,
+      "detail": "bytes=87622"
+    },
+    {
+      "name": "file_e3_e2e_sample_efficiency.csv",
+      "ok": true,
+      "detail": "bytes=124580"
+    },
+    {
+      "name": "file_e4_severity_strat.csv.gz",
+      "ok": true,
+      "detail": "bytes=1026698"
+    },
+    {
+      "name": "file_e4_atom_audit.csv",
+      "ok": true,
+      "detail": "bytes=14782"
+    },
+    {
+      "name": "file_e5_per_attack.csv",
+      "ok": true,
+      "detail": "bytes=240110"
+    },
+    {
+      "name": "file_e6_mnar_stress.csv",
+      "ok": true,
+      "detail": "bytes=300218"
+    },
+    {
+      "name": "file_cross_period_transfer.csv",
+      "ok": true,
+      "detail": "bytes=67500"
+    },
+    {
+      "name": "file_audit_3a_novel_vector.csv",
+      "ok": true,
+      "detail": "bytes=124498"
+    },
+    {
+      "name": "file_audit_3b_benign_mnar.csv",
+      "ok": true,
+      "detail": "bytes=260599"
+    },
+    {
+      "name": "file_audit_3c_large_cal.csv",
+      "ok": true,
+      "detail": "bytes=3926"
+    },
+    {
+      "name": "file_benchmark_4bb.csv",
+      "ok": true,
+      "detail": "bytes=521"
+    },
+    {
+      "name": "file_benchmark_overhead.csv",
+      "ok": true,
+      "detail": "bytes=97"
+    },
+    {
+      "name": "16_periods",
+      "ok": true,
+      "detail": "periods=['CIC0', 'CIC1', 'CIC6', 'CIC7', 'HIK0', 'HIK1', 'HIK2', 'HIK3', 'ToN2', 'ToN3', 'ToN4', 'ToN5', 'UNSW4', 'UNSW5', 'UNSW6', 'UNSW7']"
+    },
+    {
+      "name": "4_corpora",
+      "ok": true,
+      "detail": "corpora=['CIC', 'HIK', 'ToN', 'UNSW']"
+    },
+    {
+      "name": "4_backbones",
+      "ok": true,
+      "detail": "backbones=['ET', 'HGB', 'LGBM', 'ResMLP']"
+    },
+    {
+      "name": "valid_recall_fpr",
+      "ok": true,
+      "detail": "all in [0,1]"
+    },
+    {
+      "name": "exact_cov_1",
+      "ok": true,
+      "detail": "Exact thr_cov == 1.0"
+    },
+    {
+      "name": "holm_adjusted_present",
+      "ok": true,
+      "detail": "rows=50"
+    }
+  ],
+  "passed": true
+}

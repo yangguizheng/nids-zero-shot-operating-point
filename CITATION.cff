@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+title: "Zero-Shot Operating-Point Stabilization Under Unseen Missing Feature-Group Templates in Flow-Based Intrusion Detection"
+message: "If you use this software or the accompanying results, please cite the archived release."
+type: software
+version: "1.0.0"
+date-released: "2026-12-25"
+authors:
+  - family-names: "Tan"
+    given-names: "Kejiu"
+    orcid: "https://orcid.org/0009-0004-3140-8452"
+    affiliation: "Hechi University"
+  - family-names: "Yang"
+    given-names: "Guizheng"
+    orcid: "https://orcid.org/0009-0006-6585-7015"
+    affiliation: "Hechi University"
+  - family-names: "Luo"
+    given-names: "Chengdong"
+    orcid: "https://orcid.org/0009-0002-7519-886X"
+    affiliation: "Hechi University"
+  - family-names: "Wang"
+    given-names: "Caixia"
+    orcid: "https://orcid.org/0009-0001-0114-1572"
+    affiliation: "Hechi University"
+  - family-names: "Zhou"
+    given-names: "Jingsong"
+    orcid: "https://orcid.org/0009-0001-8501-4959"
+    affiliation: "Hechi University"
+abstract: "Reproducible code for zero-shot operating-point stabilization (MTC-Conf and BSEL+) under structured feature-group missingness in flow-based network intrusion detection."
+license: MIT
+repository-code: "https://github.com/yangguizheng/nids-zero-shot-operating-point"
+keywords:
+  - network intrusion detection
+  - conformal calibration
+  - missing feature groups
+  - operating-point stabilization
+  - submodular model selection
+  - reproducible research
